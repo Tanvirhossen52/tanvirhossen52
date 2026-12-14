@@ -1,6 +1,9 @@
 <!-- Banner Image -->
+<!-- Animated Typing Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=175§ion=header&text=Tanvir%20Hossen&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20TypeScript%2C%20React%2C%20Node.js%20%26%20PostgreSQL&descSize=15&descAlignY=62" alt="Profile Banner" />
+  <a href="https://github.com/Tanvirhossen52">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=2563EB¢er=true&vCenter=true&width=800&height=120&lines=Hi%2C+I%27m+Tanvir+Hossen+%F0%9F%91%8B;Full-Stack+Software+Developer;Frontend+%E2%80%A2+Backend+%E2%80%A2+Databases+%E2%80%A2+API;Let%27s+build+something+amazing%21" alt="Typing Animation" />
+  </a>
 </p>
 
 <!-- Name & Designation -->
