@@ -27,10 +27,40 @@ I am a Full-Stack Web Developer focused on building clean, responsive user inter
 
 <!-- Skills (Icons Only — No Bullet Points) -->
 ### 🛠️ Tech Stack & Skills
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,nodejs,express,postgres,firebase,git,github,postman,vercel&perline=8" alt="Tech Stack Icons" />
-  </a>
+
+**🎨 Frontend Development**
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=38bdf8" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=facc15" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=38bdf8" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-0f172a?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=f97316" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=3b82f6" alt="CSS3" />
+</p>
+
+**⚙️ Backend & API Development**
+<p>
+  <img src="https://img.shields.io/badge/Node.js-0f172a?style=for-the-badge&logo=nodedotjs&logoColor=4ade80" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-0f172a?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/REST_API-0f172a?style=for-the-badge&logo=fastapi&logoColor=38bdf8" alt="REST API" />
+  <img src="https://img.shields.io/badge/JWT_Auth-0f172a?style=for-the-badge&logo=jsonwebtokens&logoColor=f43f5e" alt="JWT" />
+  <img src="https://img.shields.io/badge/Firebase-0f172a?style=for-the-badge&logo=firebase&logoColor=facc15" alt="Firebase" />
+</p>
+
+**🗄️ Databases**
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=38bdf8" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQL-0f172a?style=for-the-badge&logo=databricks&logoColor=60a5fa" alt="SQL" />
+</p>
+
+**🧰 Other Tools & Deployment**
+<p>
+  <img src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=f97316" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Postman-0f172a?style=for-the-badge&logo=postman&logoColor=fb923c" alt="Postman" />
+  <img src="https://img.shields.io/badge/Vercel-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/VS_Code-0f172a?style=for-the-badge&logo=visualstudiocode&logoColor=38bdf8" alt="VS Code" />
 </p>
 
 ---
