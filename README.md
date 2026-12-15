@@ -87,3 +87,67 @@ I am a Full-Stack Web Developer focused on building clean, responsive user inter
   <img src="https://github-readme-stats.vercel.app/api?username=Tanvirhossen52&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanvirhossen52&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
+
+
+# 🎟️ EventHive — Event Management & Ticket Booking API
+
+A robust, scalable RESTful backend API for event management and ticket booking. Built with **TypeScript**, **Express.js**, and **PostgreSQL**, featuring secure JWT authentication, role-based access control, and structured relational database design.
+
+---
+
+## 🌐 Live Deployment
+- **Live API Base URL:** https://event-hive-assignment2.vercel.app/
+
+---
+
+## 🛠️ Tech Stack
+- **Language:** TypeScript
+- **Runtime & Framework:** Node.js, Express.js
+- **Database:** PostgreSQL (`pg`)
+- **Authentication & Security:** JSON Web Tokens (JWT), Role-Based Access Control (RBAC), Password Hashing
+- **Tools & Deployment:** Git, GitHub, Postman, Vercel
+
+---
+
+## ✨ Key Features
+- **User Authentication & Authorization:** Secure user registration and login using JWT with role-based permissions (`Admin` / `User`).
+- **Event Management:** Full CRUD operations to create, view, update, and delete events with validation.
+- **Ticket Booking System:** Allows authenticated users to book event tickets and manage their bookings with relational data integrity.
+- **Structured Error Handling:** Centralized error-handling middleware and clean HTTP status responses.
+- **Cloud Ready:** Deployed seamlessly on Vercel with PostgreSQL database integration.
+
+---
+
+## ⚙️ Local Installation & Setup
+
+1. **Clone the repository:**
+```bash
+git clone https://github.com/Tanvirhossen52/EventHive_Assignment2.git
+cd EventHive_Assignment2
+```
+
+2. **Install dependencies:**
+```bash
+npm install
+```
+
+3. **Configure Environment Variables:**
+Create a `.env` file in the root directory and add your database and JWT credentials:
+```env
+PORT=5000
+DATABASE_URL=your_postgresql_connection_string
+JWT_SECRET=your_jwt_secret_key
+```
+
+4. **Run the development server:**
+```bash
+npm run dev
+```
+
+---
+
+## 👨‍💻 Author
+- **Tanvir Hossen** — https://github.com/Tanvirhossen52
+
+
+
